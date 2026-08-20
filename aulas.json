@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "componenteCurricular": "Matemática",
+    "professor": "inês",
+    "diaSemana": "Segunda",
+    "ordem": 1
+  },
+  {
+    "id": 3,
+    "componenteCurricular": "back-end",
+    "professor": "patrick",
+    "diaSemana": "Segunda",
+    "ordem": 2
+  }
+]
